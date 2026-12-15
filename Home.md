@@ -1,5 +1,7 @@
 # DevPath AI — 한국 백엔드 개발자 커리어 맞춤 AI 학습 플랫폼
 
+> [장기 중단 후 운영 인계](docs/superpowers/handoff-2026-12-16-session-close.md) · [복구 트러블슈팅](docs/superpowers/reports/2026-12-15-aws-pause-troubleshooting.md)
+
 > **"사수 없는 0~3년차 개발자의 첫 AI 사수"**
 
 한국 백엔드 개발자 커리어를 타겟으로, **AI 개인화 학습 경로**와 **실습 기반 AI 코드 리뷰**, **학습 맥락 연결 커뮤니티**를 결합한 학습 플랫폼입니다.
