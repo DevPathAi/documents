@@ -1,7 +1,7 @@
 # 핸드오프 — 2026-11-27 세션 마감 (운영 AWS 전체 일시 정지 · RDS 재정지 장치)
 
 > 앞 문서: `handoff-2026-10-17-session-close.md`(GPU 자동 복구 완료 · 다음 릴리스 캠페인 준비 목록) · `handoff-2026-10-16-release-campaign-ms-20261016-promoted.md`(다음 candidate 입력 §5).
-> 이 문서가 다음 세션의 시작점이다. **다음 세션 첫 동작은 §1.**
+> **이전 기록** · 다음 세션은 [12월 운영 인계서](handoff-2026-12-16-session-close.md)에서 시작한다. 아래 절차는 11월 당시의 일시 정지 조건에만 적용된다.
 > 정본(절차 · 리소스 · 검증) = gitops 런북 `docs/runbook-k3s-bootstrap.md` 「일시 정지 — 지우지 않고 세워 둘 때」 · 「데이터베이스를 계속 세워 두기 (keep the database stopped)」(develop `d42912a1` · `db39a0ba`).
 
 ## 0. 한 줄 요약
